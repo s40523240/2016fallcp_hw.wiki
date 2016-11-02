@@ -4,9 +4,9 @@ Welcome to the 2016fallcp_hw wiki!
 
 ## 創造力:
 
-1.自學能力(獨立學習的能力)
+1.自學能力
 
-2.程式能力(工具-特定格式)
+2.程式能力
 
 3.想像力
 
@@ -23,15 +23,15 @@ Welcome to the 2016fallcp_hw wiki!
 編輯hithub wiki
 
 
-github page (關於github page的限制)
+github page
 
-index.html (創建倉儲username.github.io)
+index.html 
 
-html img (標籤-圖片)
+html img 
 
 html a (標籤-超連結)
 
-EX.虎科大40523219個人網頁
+
 
 # Week3
 
@@ -50,7 +50,7 @@ Vimeo上傳視頻 (虎尾科大機械設計工程)
 修改Proxy (proxy.mde.tw:3128)
 
 使用近端程式修改 (start.dat)
-
+# Week5 放假
 # Week6
 
 近端可攜環境下才能使用git指令
