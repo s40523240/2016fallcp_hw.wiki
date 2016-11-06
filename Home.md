@@ -10,13 +10,7 @@ Welcome to the 2016fallcp_hw wiki!
 
 3.想像力
 
-團隊
 
-學習與同學協同完成事務
-
-效率
-
-學習更精簡的學習方式
 
 # Week2
 
@@ -35,7 +29,7 @@ html a (標籤-超連結)
 
 # Week3
 
-path影音存檔目錄 (位置)
+path影音存檔目錄 (位置) 
 recording options (影音設備選定)
 shift+Print Scr (開始錄製/停止錄製)
 Zoomlt內建工具 (縮放螢幕、書寫版面)
@@ -55,7 +49,7 @@ Vimeo上傳視頻 (虎尾科大機械設計工程)
 
 近端可攜環境下才能使用git指令
 
-git clone (克隆倉儲)
+git clone 
 
 git beanch (所在分支)
 
