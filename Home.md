@@ -4,11 +4,11 @@ Welcome to the 2016fallcp_hw wiki!
 
 ## 創造力:
 
-1.自學能力
+1.自學能力-指讓一個人獨立學習得能力
 
-2.程式能力
+2.程式能力-利用工具安排規劃特定格式化流程的能力
 
-3.想像力
+3.想像力-用想像出來的能力
 
 
 
@@ -25,22 +25,19 @@ html img
 
 html a (標籤-超連結)
 
+利用Python3 亂數分組排座位程式來進行分組
+
 
 
 # Week3
 
-path影音存檔目錄 (位置) 
-recording options (影音設備選定)
-shift+Print Scr (開始錄製/停止錄製)
-Zoomlt內建工具 (縮放螢幕、書寫版面)
-C:\mde\ana2016fal\data\apps
-
-ShareX錄製視頻
+利用ShareX錄製視頻
 
 Vimeo上傳視頻 (虎尾科大機械設計工程)
 
 # Week4
 
+lan設定 proxy.mde.tw 3128
 修改Proxy (proxy.mde.tw:3128)
 
 使用近端程式修改 (start.dat)
@@ -49,25 +46,11 @@ Vimeo上傳視頻 (虎尾科大機械設計工程)
 
 近端可攜環境下才能使用git指令
 
-git clone 
+學習如何 git clone 
 
-git beanch (所在分支)
-
-cd 名稱 (更換目錄)
-
-mkdir 名稱 (建立子目錄)
-
-Y:\名稱 > git clone 連結網址
-
-EX. cd tmp -> git clone 連結網址 -> 2016fallcpb -> user -> yen.leo
 
 # Week7
 
-() 函式、功能
-([]) (元素)
-for i in range (起始,上限,增量值)
-range (圈定範圍)
-end="" (去除跳行)
-sep="" (去除空格)
-split(",") (切割)
-[:-1] (捨棄末項)
+製作自己的網誌
+
+# Week8 學員自評分數
