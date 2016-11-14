@@ -54,3 +54,10 @@ lan設定 proxy.mde.tw 3128
 製作自己的網誌
 
 # Week8 學員自評分數
+
+# Week9 學員自評分數 
+# Week10 leo editor
+         以程式方法管理資料
+         有從屬關係的樹狀架構
+         網誌
+     
